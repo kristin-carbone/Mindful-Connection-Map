@@ -1,51 +1,135 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Map to Mindful Connection · Kristin Carbone</title>
-  <meta name="description" content="A free, four-question practice to help you pause and consider your response when a moment with your teen gets difficult.">
-  <style>
-    :root{color-scheme:light;--ink:#1C1916;--muted:#80613D;--plum:#80613D;--line:#D8C2A8}
-    *{box-sizing:border-box}body{margin:0;background:#F6F2E7;color:var(--ink);font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    .brand{max-width:1080px;margin:auto;padding:30px 28px;font:20px Georgia,serif;color:#1C1916}
-    main{max-width:1080px;margin:15px auto 48px;padding:0 28px}.sheet{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;padding:clamp(26px,5vw,56px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#F6F2E7,#EDE0D0)}
-    .eyebrow{margin:0 0 20px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:650}
-    h1{font:normal clamp(36px,5vw,55px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:0 0 24px;color:#1C1916}h1 em{font-weight:normal;color:#80613D}
-    p{margin:0 0 19px}.intro{font-size:19px;line-height:1.55}.muted{color:var(--muted)}
-    .steps{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0}.steps span{font:15px Georgia,serif;padding:7px 11px;border:1px solid var(--line);border-radius:24px;background:#FFFFFF;color:#80613D}
-    .signature{font:19px/1.5 Georgia,serif;margin:28px 0 0;color:#80613D}.signup{align-self:center;background:#FFFFFF;border:1px solid #D8C2A8;border-radius:14px;padding:28px}
-    h2{font:normal 29px/1.2 Georgia,serif;margin:0 0 15px;color:#1C1916}.signup p{font-size:15px}.small{font-size:13px!important;color:var(--muted)}
-    .kit-form{min-width:0;margin:23px 0 18px}.kit-form .formkit-form{max-width:100%;width:100%;border:0!important;background:transparent!important}.kit-form .formkit-form [data-style="clean"]{padding:0!important}
-    .kit-form .formkit-input{font-size:16px!important;border-color:#A98351!important;border-radius:7px!important;min-height:48px}.kit-form .formkit-submit{background:#80613D!important;color:#FFFFFF!important;border-radius:7px!important;min-height:48px;font-size:16px!important}.kit-form .formkit-submit span{color:#FFFFFF!important}.kit-form input[type="checkbox"]{accent-color:#80613D}
-    :focus-visible{outline:3px solid #A98351;outline-offset:4px}footer{padding:0 28px 30px;text-align:center;font-size:13px;color:var(--muted)}
-    @media(max-width:760px){.brand{padding:24px}.sheet{grid-template-columns:1fr;gap:30px;padding:27px 23px}main{padding:0 16px;margin-top:0}.signup{padding:24px 20px}.intro{font-size:18px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>Your Map to Mindful Connection · Kristin Carbone</title>
+<meta name="description" content="A free, four-question practice to help you pause and consider your response when a moment with your teen gets difficult.">
+<style>
+:root{color-scheme:only light;--ivory:#F6F2E7;--gold:#A98351;--linen:#EDE0D0;--tan:#D8C2A8;--ink:#1C1916;--bronze:#80613D;--white:#FFFFFF}
+*{box-sizing:border-box}html{background:var(--ivory);scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1,h2,h3,p,li,blockquote,figcaption,span,label,small{color:inherit}
+.brand{max-width:1120px;margin:auto;padding:28px 24px 22px;color:var(--ink);font:21px Georgia,serif}
+main{max-width:1120px;margin:0 auto;padding:0 24px 30px}
+.hero{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:clamp(24px,5vw,58px);align-items:center;padding:clamp(26px,5vw,54px);border:1px solid var(--tan);border-radius:18px;background:linear-gradient(135deg,var(--ivory),var(--linen));color:var(--ink)}
+.eyebrow{margin:0 0 17px;font-size:11px;text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:var(--ink)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;color:var(--ink);margin:0}
+h1{font-size:clamp(36px,4.55vw,53px);line-height:1.10;letter-spacing:-.035em;margin-bottom:22px}
+h1 em{font-weight:normal;color:var(--bronze)}
+h2{font-size:clamp(26px,3vw,32px);line-height:1.2;letter-spacing:-.025em}
+h3{font-size:21px;line-height:1.25;color:var(--bronze)}
+p{margin:0 0 16px;color:var(--ink)}
+.intro{font-size:19px;line-height:1.5;margin-bottom:16px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;list-style:none;margin:22px 0 0;padding:0}
+.steps li{border:1px solid var(--tan);border-radius:24px;background:var(--white);padding:6px 13px;color:var(--bronze);font:15px/1.4 Georgia,serif}
+.signup{min-width:0;background:var(--white);color:var(--ink);border:1px solid var(--tan);border-radius:12px;padding:30px}
+.signup h2{font-size:30px;margin-bottom:11px}.signup p{font-size:15px}
+.signup .small{font-size:13px;color:var(--bronze);margin:15px 0 0}
+.kit-form{min-width:0;margin:22px 0 16px}
+.kit-form .formkit-form{max-width:100%;width:100%;border:0!important;background:transparent!important;color:var(--ink)!important}
+.kit-form .formkit-form [data-style="clean"]{padding:0!important}
+.kit-form .formkit-form label,.kit-form .formkit-form .formkit-checkboxes,.kit-form .formkit-form .formkit-checkboxes span{color:var(--ink)!important}
+.kit-form .formkit-input{font-size:16px!important;border-color:var(--gold)!important;border-radius:7px!important;min-height:48px;background:var(--white)!important;color:var(--ink)!important}
+.kit-form .formkit-input::placeholder{color:#655C53!important;opacity:1}
+.kit-form .formkit-submit{background:var(--bronze)!important;color:var(--white)!important;border-radius:7px!important;min-height:48px;font-size:16px!important}
+.kit-form .formkit-submit span{color:var(--white)!important}
+.kit-form input[type="checkbox"]{accent-color:var(--bronze)}
+.preview-field{border:1px solid var(--gold);border-radius:7px;background:var(--white);padding:12px;color:#544C43;font-size:16px}
+.preview-check{display:flex;gap:10px;align-items:flex-start;margin:14px 0 16px;color:var(--ink);font-size:15px;line-height:1.55}
+.preview-square{border:1px solid #A98351;border-radius:3px;width:18px;height:18px;margin-top:3px;flex:none;background:var(--white)}
+.button,.preview-button{display:block;width:100%;background:var(--bronze);color:var(--white);text-align:center;border:1px solid var(--bronze);border-radius:7px;padding:11px 18px;min-height:48px;font-weight:650;font-size:16px;text-decoration:none}
+.button:hover{background:#695033;border-color:#695033;color:var(--white)}
+.preview-kit{margin:11px 0 0;text-align:center;color:#35312E;font-weight:700;font-size:14px}
+.benefits{padding:39px 8px 35px;text-align:center}
+.benefits h2{max-width:700px;margin:auto}
+.benefit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.benefit{border-top:1px solid var(--gold);padding:17px 3px 0}
+.benefit h3{margin:0 0 8px}.benefit p{font-size:15.5px;margin:0}
+.about{display:grid;grid-template-columns:clamp(140px,19vw,210px) minmax(0,1fr);gap:clamp(24px,4.5vw,54px);align-items:center;border:1px solid var(--tan);border-radius:16px;background:var(--white);padding:32px 40px;color:var(--ink)}
+.portrait{width:100%;height:auto;aspect-ratio:1;display:block;object-fit:contain}
+.about h2{margin-bottom:6px}.credentials{font-size:13px;line-height:1.55;font-weight:600;color:var(--bronze);margin-bottom:15px}
+.mission{font:18px/1.6 Georgia,serif;color:var(--ink)}
+.about-copy p:last-child{margin-bottom:0}
+.method{font:17px/1.5 Georgia,serif;color:var(--bronze);font-weight:bold;margin:11px 0 0}
+.testimonial{margin:0;padding:31px 24px 28px;text-align:center;border-bottom:1px solid var(--tan);color:var(--ink)}
+.testimonial blockquote{max-width:740px;margin:0 auto 11px;font:italic 23px/1.45 Georgia,serif;color:var(--bronze)}
+.testimonial figcaption{font-size:14px;color:var(--ink)}
+.testimonial .name{font-weight:700;color:var(--ink);font-size:15px;display:block}
+.testimonial .context{display:block;color:var(--bronze);margin-top:3px}
+.close{text-align:center;padding:28px 20px 6px;color:var(--ink)}
+.close p{margin-bottom:14px}
+.close .button{max-width:204px;margin:auto}
+footer{padding:0 24px 26px;text-align:center;font-size:13px;color:var(--bronze)}
+.review-banner{background:var(--linen);color:var(--ink);text-align:center;border-bottom:1px solid var(--tan);font-size:13px;padding:8px 16px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@media(max-width:760px){
+.brand{padding:22px 19px 19px}main{padding:0 15px 26px}.hero{grid-template-columns:1fr;gap:25px;padding:27px 22px}
+h1{font-size:clamp(35px,8.5vw,49px);margin-bottom:17px}.intro{font-size:18px}.signup{padding:23px 20px}.signup h2{font-size:28px}
+.benefits{padding:32px 12px 29px}.benefit-grid{grid-template-columns:1fr;gap:18px;margin:19px 0 0}.benefit{padding:15px 4px 0}
+.about{grid-template-columns:1fr;gap:18px;padding:26px 23px}.portrait{width:168px;justify-self:center}.about h2{text-align:center}.credentials{text-align:center}.mission{font-size:17.5px}
+.testimonial{padding:27px 14px}.testimonial blockquote{font-size:21px}.close{padding:25px 14px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-color-scheme:dark){
+html,body{color-scheme:only light;background:#F6F2E7;color:#1C1916}
+h1,h2,p,.brand,.signup,.about,.eyebrow,.testimonial figcaption,.testimonial .name,.preview-check{color:#1C1916}
+h1 em,h3,.credentials,.method,.steps li,.testimonial blockquote,.testimonial .context,.signup .small,footer{color:#80613D}
+.button,.preview-button{background:#80613D;color:#FFFFFF}
+}
+</style>
 </head>
 <body>
-  <header class="brand">My Organic Soulution</header>
-  <main>
-    <div class="sheet">
-      <section aria-labelledby="title">
-        <p class="eyebrow">The Courage to LOVE · Your free companion</p>
-        <h1 id="title">Your Map to<br><em>Mindful Connection</em></h1>
-        <p class="intro">For the moments when you want to respond differently, but you’re already feeling frustrated.</p>
-        <p>This simple, four-question practice helps you notice what you’re feeling, question your assumptions, and consider how you want to respond to your teen.</p>
-        <div class="steps" aria-label="The four steps"><span>Notice</span><span>Question</span><span>Reframe</span><span>Choose</span></div>
-        <p class="muted">Keep it nearby as you work through The Courage to LOVE. You can come back to it whenever you need a moment to pause.</p>
-        <p class="signature">Blessings,<br>Kristin</p>
-      </section>
-      <section class="signup" aria-labelledby="signup-title">
-        <h2 id="signup-title">Get your free Map.</h2>
-        <p>Enter your email to request your copy.</p>
-        <div class="kit-form">
-          <script async data-uid="81b751e2f9" src="https://kristin-carbone33.kit.com/81b751e2f9/index.js"></script>
-          <noscript><p>Please enable JavaScript to load the signup form.</p></noscript>
-        </div>
-        <p class="small">Already receiving my emails? Use the same email address so I know you’d like the Map, too.</p>
-      </section>
+
+<header class="brand">My Organic Soulution</header>
+<main>
+  <div class="hero">
+    <section aria-labelledby="title">
+      <p class="eyebrow">Resolutions in Sweatpants · Your free gift</p>
+      <h1 id="title">Your Map to <em>Mindful Connection</em></h1>
+      <p class="intro">For the moments when you want to respond differently, but you’re already feeling frustrated.</p>
+      <p>This simple, four-question practice helps you notice what you’re feeling, question your assumptions, and consider how you want to respond to your teen.</p>
+      <ul class="steps" aria-label="The four steps"><li>Notice</li><li>Question</li><li>Reframe</li><li>Choose</li></ul>
+    </section>
+    <section class="signup" id="get-your-map" aria-labelledby="signup-title">
+      <h2 id="signup-title">Get your free Map.</h2>
+      <p>A two-minute mindset reset for moms raising tweens and teens.</p>
+      <div class="kit-form">
+        <script async data-uid="81b751e2f9" src="https://kristin-carbone33.kit.com/81b751e2f9/index.js"></script>
+        <noscript><p>Please enable JavaScript to load the signup form.</p></noscript>
+      </div>
+      <p class="small">Already receiving my emails? Use the same email address so I know you’d like the Map, too.</p>
+    </section>
+  </div>
+  <section class="benefits" aria-labelledby="benefits-title">
+    <h2 id="benefits-title">Before you react, find your way back to connection.</h2>
+    <div class="benefit-grid">
+      <div class="benefit"><h3>Recognize your triggers</h3><p>Notice how a short reply or a change in tone is affecting you.</p></div>
+      <div class="benefit"><h3>Question the story</h3><p>Consider another possibility before assuming your teen’s behavior is about you.</p></div>
+      <div class="benefit"><h3>Respond with intention</h3><p>Decide how you want to show up, even when a conversation feels difficult.</p></div>
     </div>
-  </main>
-  <footer>Kristin Carbone · My Organic Soulution</footer>
+  </section>
+  <section class="about" aria-labelledby="about-title">
+    <img class="portrait" src="Kristin-Carbone-Headshot.webp" alt="Kristin Carbone, smiling in her gold-bordered portrait" width="1266" height="1266">
+    <div class="about-copy">
+      <h2 id="about-title">Hi, I'm Kristin.</h2>
+      <p class="credentials">Cosmic Coach · Astrologer · Creator of The Courage Method™</p>
+      <p class="mission">Helping moms use astrology to strengthen their relationships, better understand themselves, and discover who they're becoming beyond motherhood.</p>
+      <p>The Map is a simple way to begin putting my approach into practice. And you don’t need to know astrology to use it.</p>
+      <p class="method">See It → Understand It → Choose Differently</p>
+    </div>
+  </section>
+  <figure class="testimonial">
+    <blockquote>“Fantastic reading! Very eye opening. I loved Kristin's way of explaining all the information.”</blockquote>
+    <figcaption><span class="name">— Heidi G.</span><span class="context">Astrology reading client</span></figcaption>
+  </figure>
+  <section class="close" aria-label="Claim your Map">
+    <p>Keep the Map nearby for those moments when you need to pause.</p>
+    <a class="button" href="#get-your-map">Get my Map</a>
+  </section>
+</main>
+<footer>Kristin Carbone · My Organic Soulution</footer>
 </body>
 </html>
